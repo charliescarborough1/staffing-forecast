@@ -124,7 +124,7 @@ All of the sample data is synthetic.
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/<you>/staffing-forecast.git
+git clone https://github.com/charliescarborough1/staffing-forecast.git
 cd staffing-forecast
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
