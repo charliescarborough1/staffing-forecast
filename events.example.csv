@@ -1,0 +1,7 @@
+# Manual overrides for dates in the forecast week.
+# multiplier: 1.4 = 40% busier, 0.7 = 30% slower, 0 = closed.
+# start_hour / end_hour (24h, end exclusive) are optional; leave blank for the whole day.
+date,multiplier,start_hour,end_hour,note
+2026-10-30,1.25,17,22,Local high school football game
+2026-10-31,1.40,16,22,Halloween evening
+# 2026-11-26,0,,,Thanksgiving - closed

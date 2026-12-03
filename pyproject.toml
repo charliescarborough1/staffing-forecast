@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "staffing-forecast"
+version = "1.0.0"
+description = "Forecast hourly restaurant headcount from trailing sales averages and a labor % target."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["pandas>=1.5", "numpy>=1.23", "PyYAML>=6.0", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+square = ["requests>=2.31"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+staffing-forecast = "staffing_forecast.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["staffing_forecast*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

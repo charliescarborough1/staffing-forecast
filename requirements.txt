@@ -1,0 +1,7 @@
+pandas>=1.5
+numpy>=1.23
+PyYAML>=6.0
+matplotlib>=3.6
+pytest>=7.0
+# Optional, only for the Square adapter (staffing-forecast square-export):
+# requests>=2.31
